@@ -1,15 +1,8 @@
 {
  "login": "lacsapadnan",
- "fetched_at": "2026-12-04T17:17:05Z",
- "total": 7206,
+ "fetched_at": "2026-12-05T17:17:07Z",
+ "total": 7211,
  "days": [
-  {"date": "2025-11-30", "count": 4, "level": 1},
-  {"date": "2025-12-01", "count": 9, "level": 1},
-  {"date": "2025-12-02", "count": 8, "level": 1},
-  {"date": "2025-12-03", "count": 19, "level": 1},
-  {"date": "2025-12-04", "count": 31, "level": 2},
-  {"date": "2025-12-05", "count": 12, "level": 1},
-  {"date": "2025-12-06", "count": 13, "level": 1},
   {"date": "2025-12-07", "count": 1, "level": 1},
   {"date": "2025-12-08", "count": 19, "level": 1},
   {"date": "2025-12-09", "count": 5, "level": 1},
@@ -373,7 +366,8 @@
   {"date": "2026-12-02", "count": 5, "level": 1},
   {"date": "2026-12-03", "count": 7, "level": 1},
   {"date": "2026-12-04", "count": 32, "level": 2},
-  {"date": "2026-12-05", "count": 0, "level": 0}
+  {"date": "2026-12-05", "count": 5, "level": 1},
+  {"date": "2026-12-06", "count": 0, "level": 0}
  ],
  "repos": [
   {"name": "Sistem-Informasi-Sekolah", "description": "Sistem informasi sekolah bebasis web menggunakan framework laravel 11, demo premium ⬇️", "language": "CSS", "color": "#663399", "stars": 60, "forks": 12, "url": "https://github.com/lacsapadnan/Sistem-Informasi-Sekolah", "pushed_at": "2025-08-20"},
